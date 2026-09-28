@@ -1,93 +1,101 @@
-# Hi there, I'm Fatima Masood 👋 
+# Fatima Masood
+
+**AI Researcher · Software Engineer · XAI & Quantum ML**
+
+*Engineering explainable AI systems where accuracy alone is not enough.*
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/fatimamasoodfm/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.kaggle.com/fatemadev"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
-  <a href="mailto:thejuniordeve@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/fatimamasoodfm/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.kaggle.com/fatemadev"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"></a>
+  <a href="mailto:thejuniordeve@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-### 🚀 AI Researcher | Software Engineer • AI/ML • Flutter
-> *Engineering Explainable AI Systems Where Accuracy Alone Is Not Enough.*
+---
 
-I am a **Master’s student in Artificial Intelligence**, specializing in **Explainable AI (XAI)** and **Quantum Machine Learning**. My core passion lies in breaking down the "black box" of complex deep learning models specifically for critical healthcare systems and diagnostic transparency. Parallelly, I am an experienced **Flutter Developer** with a production-first mindset for building scalable mobile systems.
+I am a Master's student in Artificial Intelligence, working at the intersection of **Explainable AI** and **Quantum Machine Learning**. My focus is on breaking down the black box of deep learning models for high-stakes domains — particularly clinical diagnostics — where interpretability is not a nice-to-have but a requirement for adoption.
+
+Alongside research, I build production-grade systems: end-to-end ML pipelines, mobile applications in Flutter, and deployed inference services.
 
 ---
 
-## 🧠 Research Focus & Core Areas
+## Research Focus
 
-* **Beyond the Black Box (XAI):** Utilizing feature attribution methods (SHAP, LIME, Integrated Gradients, Grad-CAM) to make medical diagnostics interpretable for clinicians.
-* **Quantum Machine Learning:** Developing hybrid quantum-classical neural networks to optimize high-stakes predictive systems.
-* **Trustworthy Decision Frameworks:** Combining advanced deep learning (GNNs, Transformers) with interpretable algorithms like Fuzzy Logic.
+**Explainable AI for healthcare.** Applying feature attribution methods (SHAP, LIME, Integrated Gradients, Grad-CAM) to make medical diagnostics interpretable for clinicians, not just data scientists.
+
+**Quantum Machine Learning.** Building hybrid quantum-classical neural networks and studying whether the added complexity can be justified through interpretability analysis.
+
+**Trustworthy decision frameworks.** Combining deep learning architectures (GNNs, Transformers) with rule-based interpretable layers like Fuzzy Logic.
 
 ---
 
-## 🛠️ Technical Ecosystem
+## Tech Stack
 
-| Domain | Tools & Frameworks |
+| Domain | Tools |
 | :--- | :--- |
-| **Explainable AI (XAI)** | SHAP • LIME • Integrated Gradients • Grad-CAM • Fuzzy Logic |
-| **Deep & Machine Learning** | PyTorch • TensorFlow • Keras • Scikit-Learn • GNNs • LSTMs |
-| **Quantum Computing** | PennyLane • Hybrid QCNNs |
-| **Data Science & Analytics**| Python • Pandas • NumPy • Matplotlib • Seaborn |
-| **Mobile Engineering** | Flutter • Dart • Firebase • Supabase • Bloc/Provider • REST APIs |
+| **Explainable AI** | SHAP · LIME · Integrated Gradients · Grad-CAM · EigenCAM · Fuzzy Logic |
+| **Deep Learning** | PyTorch · TensorFlow · Keras · Scikit-Learn · GNNs · LSTMs |
+| **Computer Vision** | YOLOv8 · ONNX Runtime · OpenCV · Ultralytics |
+| **Quantum ML** | PennyLane · Hybrid QCNNs |
+| **Data Science** | Python · Pandas · NumPy · Matplotlib · Seaborn |
+| **Mobile** | Flutter · Dart · Firebase · Supabase · REST APIs |
+| **Deployment** | Hugging Face Spaces · Gradio · Docker · Git |
 
 ---
 
-## 📄 Research Publication & Academic Work
+## Featured Projects
 
-### 🧬 Towards Trustworthy Quantum Machine Learning in Clinical Diagnostics
+### RadXplain — Explainable Chest X-Ray Abnormality Detection
+*YOLOv8s · EigenCAM · ONNX · Gradio*
 
-**Research Paper**
+End-to-end medical imaging system that detects 8 classes of chest X-ray abnormalities and explains each detection with an EigenCAM heatmap. Trained on 4,380 VinDr-CXR scans using Weighted Boxes Fusion of three radiologists' annotations. Achieves mAP@0.5 = 0.331 with strong per-class performance on anatomical features (Aortic enlargement AP 0.878, Cardiomegaly AP 0.864).
 
-> *A Multi-Method Explainability Study of a Hybrid Quantum-Classical Neural Network for Liver Disease Detection*
+**[Live Demo](https://fatemadevv-explainable-cxr-detector.hf.space)** · **[Code](https://github.com/fatimasood/RadXplain)**
 
-This research investigates the integration of **Hybrid Quantum-Classical Neural Networks** with **Explainable AI (XAI)** techniques for trustworthy clinical decision support.
+### XAI Hybrid Quantum Liver Disease Detection
+*PennyLane · TensorFlow · SHAP · Integrated Gradients*
 
-The study explores:
-- Hybrid quantum-classical learning architectures using PennyLane and TensorFlow
-- Multi-method explainability analysis using SHAP and Integrated Gradients
-- Feature-level interpretation for healthcare decision transparency
-- Trustworthy AI evaluation for high-stakes medical prediction systems
+Hybrid quantum-classical neural network for liver disease prediction, integrating multi-method explainability analysis. Associated with a research preprint on trustworthy quantum ML for clinical diagnostics.
 
-📄 **ResearchGate Preprint:**  
-https://doi.org/10.13140/RG.2.2.11569.34403
+**[Preprint](https://doi.org/10.13140/RG.2.2.11569.34403)** · **[Code](https://github.com/fatimasood/XAI-Hybrid-Quantum-Liver-Disease-Detection)**
 
-🔬 **Code Repository:**  
-https://github.com/fatimasood/XAI-Hybrid-Quantum-Liver-Disease-Detection
+### NeuroVerify — Trustworthy Fake News Detection
+*LSTMs · GNNs · Transformers · Fuzzy Logic*
 
-**Research Area:** Explainable AI • Quantum Machine Learning • Healthcare AI • Trustworthy AI
+Multimodal fake news detection pipeline combining sequence models, graph networks, and transformers, with a rule-based fuzzy logic layer for interpretable trust scoring.
 
----
+**[Code](https://github.com/fatimasood/NeuroVerify)**
 
-## 🔬 Featured Projects
+### Other Work
 
-### 🏥 Explainable & Quantum AI (Healthcare)
-* **[XAI Hybrid Quantum Liver Disease Detection](https://github.com/fatimasood/XAI-Hybrid-Quantum-Liver-Disease-Detection):** Research-driven hybrid quantum-classical neural network for liver disease prediction, integrating PennyLane, TensorFlow, SHAP, and Integrated Gradients for interpretable healthcare AI. This work is associated with an academic preprint on trustworthy quantum machine learning for clinical diagnostics.
-* **[CNN-Based Early Autism Detection](https://github.com/fatimasood/CNN-Based-Early-Autism-Detection-Using-Facial-Image-Analysis):** Utilizing facial image analysis with advanced CNN architectures (Xception, VGG16) integrated into a reproducible ML pipeline for early ASD biomarkers.
-* **[XAI Diabetes Prediction Engine](https://github.com/fatimasood/XAI-Diabetes-Prediction):** A Stacking Ensemble classifier mapped with LIME to provide transparent, feature-level insights into patient data.
-
-### 🛡️ Trustworthy NLP & Computer Vision
-* **[NeuroVerify Engine](https://github.com/fatimasood/NeuroVerify):** A multimodal fake news detection pipeline combining LSTMs, Graph Neural Networks (GNNs), and Transformers with a novel rule-based Fuzzy Logic system for interpretable trust scoring.
-* **[High-Resolution Face Restoration](https://github.com/fatimasood/High-Resolution-Face-Restoration-with-Hybrid-Context-Encoder):** A deep learning pipeline featuring U-Net Autoencoders, GANs, and Hybrid Context Encoders for restoring damaged portraits.
-
-### 📱 Smart Mobile Ecosystems (Flutter)
-* **[Smart Helmet Mobile App](https://github.com/fatimasood/Smart_helmet_flutter_mobileapp):** A real-time IoT-integrated Flutter application engineered for instant accident detection and emergency aid deployment.
-* **[InfoKlub App](https://github.com/fatimasood/InfoKlub-App):** A secure personal data ecosystem featuring drag-and-drop file uploads, AI-powered CV generation, and end-to-end data encryption.
+- **[CNN-Based Early Autism Detection](https://github.com/fatimasood/CNN-Based-Early-Autism-Detection-Using-Facial-Image-Analysis)** — Facial image analysis with Xception and VGG16 architectures
+- **[XAI Diabetes Prediction](https://github.com/fatimasood/XAI-Diabetes-Prediction)** — Stacking ensemble with LIME-based feature-level explanations
+- **[High-Resolution Face Restoration](https://github.com/fatimasood/High-Resolution-Face-Restoration-with-Hybrid-Context-Encoder)** — U-Net Autoencoders, GANs, and Hybrid Context Encoders
+- **[Smart Helmet App](https://github.com/fatimasood/Smart_helmet_flutter_mobileapp)** — IoT-integrated Flutter app for accident detection
+- **[InfoKlub App](https://github.com/fatimasood/InfoKlub-App)** — Encrypted personal data ecosystem with AI-powered CV generation
 
 ---
 
-## 📊 GitHub Analytics
+## Publication
 
-### 🛠️ Most Used Languages & Tech Stack
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,dart,flutter,firebase,supabase,postgres,git,docker,visualstudio,gcp" alt="My Tech Stack" />
+**Towards Trustworthy Quantum Machine Learning in Clinical Diagnostics**
+*A Multi-Method Explainability Study of a Hybrid Quantum-Classical Neural Network for Liver Disease Detection*
+
+ResearchGate preprint: [10.13140/RG.2.2.11569.34403](https://doi.org/10.13140/RG.2.2.11569.34403)
+
+---
+
+## Currently
+
+- Refining quantum-classical explainability frameworks and human-interpretable validation methods
+- Building deployment pipelines that bring research models to production
+- Open to research collaborations in XAI, medical imaging, or trustworthy AI
+
+**Ask me about:** why your model acts like a black box, and how to add transparency layers that clinicians actually trust.
+
+---
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,dart,flutter,firebase,postgres,git,docker" alt="Tech Stack" />
 </p>
 
----
-
-## 💬 Let's Collaborate!
-* 🔭 **Currently refining:** Quantum AI frameworks and human-interpretable validation models.
-* 💡 **Ask me about:** Why your model acts like a black box and how we can add transparency layers to it.
-* 🤝 **Open to:** Academic research collaboration, XAI integrations, and architectural consulting.
-
-*"I believe AI systems used in healthcare, security, and public decision-making must prioritize interpretability, accountability, and human trust—not just predictive accuracy."*
+<p align="center"><i>"AI systems used in healthcare, security, and public decision-making must prioritize interpretability, accountability, and human trust — not just predictive accuracy."</i></p>
