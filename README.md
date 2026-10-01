@@ -21,7 +21,7 @@ My background combines **AI/ML research with hands-on software engineering**, in
 
 ## Selected Work
 
-### [RadXplain](https://github.com/fatimasood/RadXplain)
+### [RadXplain](https://huggingface.co/spaces/fatemadevv/explainable-cxr-detector)
 
 **Explainable Chest X-Ray Abnormality Detection**
 
@@ -33,7 +33,7 @@ An end-to-end computer vision system for detecting and explaining chest X-ray ab
 
 ---
 
-### XAI Hybrid Quantum Liver Disease Detection
+### [XAI Hybrid Quantum Liver Disease Detection](https://xai-hybrid-quantum-liver-disease-detection-byfatima.streamlit.app/)
 
 **PennyLane · TensorFlow · SHAP · Integrated Gradients**
 
@@ -43,7 +43,7 @@ A hybrid quantum-classical neural network evaluated with multiple explainability
 
 ---
 
-### NeuroVerify
+### [NeuroVerify](https://github.com/fatimasood/NeuroVerify)
 
 **LSTM · GNN · Transformers · Fuzzy Logic**
 
