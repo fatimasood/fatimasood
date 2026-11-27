@@ -54,12 +54,21 @@ A multimodal misinformation detection framework combining neural models with an 
 ---
 
 ### Zaera
+[![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white)](https://flutter.dev)
+[![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)](https://supabase.com)
+[![Framer](https://img.shields.io/badge/Framer-black?style=flat&logo=framer&logoColor=blue)](https://framer.com)
 
-**Flutter · Firebase · Product Development**
+**Shared-Expense Management Application**
+A modern, cross-platform mobile application designed to eliminate the awkwardness of splitting expenses among roommates, couples, and friends. Built with a focus on real-world problems faced by students and people living in shared spaces.
 
-A shared-expense management application designed around real-world problems faced by students and people living in shared spaces.
+*   **Mobile Engineering:** Flutter, Dart (State Management with Riverpod)
+*   **Backend & Auth:** Supabase (PostgreSQL, RLS, Auth, Edge Functions)
+*   **Deep Linking:** Custom URL Schemes for seamless group invitations.
+*   **Product Development:** Designed with a Gen-Z aesthetic, featuring interactive UI and smooth animations.
 
-**Focus:** Mobile Engineering · Product Development · UX
+🔗 **Links:** [View Landing Page](https://zaera.framer.website) • [Download on Google Play](https://play.google.com/store/apps/details?id=com.zaera.app) 
+
+*Focus: Mobile Engineering · Product Development · UX · Full-Stack Integration*
 
 ---
 
