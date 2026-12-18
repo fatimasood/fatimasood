@@ -1,6 +1,6 @@
 # Hi, I'm Fatima Masood
 
-### AI Engineer · AI/ML Researcher · Software Engineer
+### Software & AI Engineer · AI, XAI and Quantm ML Researcher
 
 I build intelligent systems that move from **research to working software** — from machine learning and computer vision to generative AI, RAG, AI agents, and explainable AI.
 
