@@ -1,107 +1,174 @@
 # Hi, I'm Fatima Masood
 
-### Software & AI Engineer · AI, XAI and Quantum ML Researcher
+### AI & Software Engineer | Quantum AI Graduate Researcher
 
-I build intelligent systems that move from **research to working software** — from machine learning and computer vision to generative AI, RAG, AI agents, and explainable AI.
+I build intelligent systems at the intersection of **AI research and software engineering** — translating machine learning research into practical, explainable, and deployable applications.
 
-My background combines **AI/ML research with hands-on software engineering**, including Python, FastAPI, Flutter, REST APIs, Firebase, Supabase, and deployed ML applications.
+My work spans machine learning, computer vision, generative AI, RAG systems, AI agents, and hybrid quantum-classical learning, with a strong interest in building AI systems that are effective, interpretable, and scalable.
+
+---
+
+## Research Affiliation
+
+- **Research Engineer (QML & AI)** — Quantum Computing Lab (QCL), NUST
 
 ---
 
 ## What I Work On
 
-* **AI Engineering** — Python, FastAPI, LLM applications, RAG, AI agents
-* **Machine Learning** — PyTorch, TensorFlow, scikit-learn, computer vision
-* **Explainable AI** — SHAP, LIME, Integrated Gradients, Grad-CAM, EigenCAM
-* **Quantum Machine Learning** — PennyLane, hybrid quantum-classical models
-* **Software Engineering** — Flutter, Dart, Firebase, Supabase, REST APIs
-* **Deployment** — Docker, ONNX Runtime, Hugging Face Spaces, Git/GitHub
+- **AI Engineering** — Python, FastAPI, LLM Applications, RAG, AI Agents
+- **Machine Learning** — PyTorch, TensorFlow, Scikit-learn, Deep Learning
+- **Computer Vision** — OpenCV, YOLOv8, Object Detection, Image Analysis
+- **Explainable AI** — SHAP, LIME, Integrated Gradients, Grad-CAM, EigenCAM
+- **Quantum Machine Learning** — PennyLane, Hybrid Quantum-Classical Models
+- **Software Engineering** — Flutter, Dart, Firebase, Supabase, REST APIs
+- **Deployment & MLOps** — Docker, ONNX Runtime, Hugging Face Spaces, Git/GitHub
 
 ---
 
-## Selected Work
+## Selected Projects
 
 ### [RadXplain](https://huggingface.co/spaces/fatemadevv/explainable-cxr-detector)
 
 **Explainable Chest X-Ray Abnormality Detection**
 
-YOLOv8 · EigenCAM · ONNX Runtime · Gradio · VinDr-CXR
+`YOLOv8` `EigenCAM` `ONNX Runtime` `Gradio` `VinDr-CXR`
 
-An end-to-end computer vision system for detecting and explaining chest X-ray abnormalities, combining object detection with visual explanations and CPU-friendly inference.
+An end-to-end computer vision system for detecting and explaining chest X-ray abnormalities. It combines object detection with visual explanations and CPU-friendly inference.
 
-**Focus:** Computer Vision · Explainability · Model Deployment
+**Focus:** Computer Vision · Explainable AI · Model Deployment
 
 ---
 
 ### [XAI Hybrid Quantum Liver Disease Detection](https://xai-hybrid-quantum-liver-disease-detection-byfatima.streamlit.app/)
 
-**PennyLane · TensorFlow · SHAP · Integrated Gradients**
+**Hybrid Quantum-Classical Learning for Clinical Diagnostics**
 
-A hybrid quantum-classical neural network evaluated with multiple explainability methods to investigate model behavior and interpretability.
+`PennyLane` `TensorFlow` `SHAP` `Integrated Gradients`
 
-**Focus:** Quantum ML · Explainable AI · Trustworthy AI
+A hybrid quantum-classical neural network developed for liver disease risk prediction and evaluated using multiple explainability methods to investigate model behavior and interpretability.
+
+**Focus:** Quantum Machine Learning · Explainable AI · Trustworthy AI
 
 ---
 
 ### [NeuroVerify](https://github.com/fatimasood/NeuroVerify)
 
-**LSTM · GNN · Transformers · Fuzzy Logic**
+**Multimodal Misinformation Detection Framework**
 
-A multimodal misinformation detection framework combining neural models with an interpretable fuzzy-logic decision layer.
+`LSTM` `GNN` `Transformers` `Fuzzy Logic`
 
-**Focus:** NLP · Deep Learning · Interpretable AI
+A multimodal misinformation detection framework combining neural architectures with an interpretable fuzzy-logic decision layer.
+
+**Focus:** Natural Language Processing · Deep Learning · Interpretable AI
 
 ---
 
-### Zaera
-[![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white)](https://flutter.dev)
+### Zaera — Shared Expense Management Application
+
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)](https://flutter.dev)
 [![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)](https://supabase.com)
 [![Framer](https://img.shields.io/badge/Framer-black?style=flat&logo=framer&logoColor=blue)](https://framer.com)
 
-**Shared-Expense Management Application**
-A modern, cross-platform mobile application designed to eliminate the awkwardness of splitting expenses among roommates, couples, and friends. Built with a focus on real-world problems faced by students and people living in shared spaces.
+A cross-platform mobile application designed to simplify shared expenses among roommates, students, couples, and friends.
 
-*   **Mobile Engineering:** Flutter, Dart (State Management with Riverpod)
-*   **Backend & Auth:** Supabase (PostgreSQL, RLS, Auth, Edge Functions)
-*   **Deep Linking:** Custom URL Schemes for seamless group invitations.
-*   **Product Development:** Designed with a Gen-Z aesthetic, featuring interactive UI and smooth animations.
+**Technical Highlights:**
+- Cross-platform development using Flutter and Dart.
+- Backend architecture with Supabase and PostgreSQL.
+- Authentication, Row-Level Security (RLS), and Edge Functions.
+- Group management and custom deep-linking for invitations.
+- Product design, user experience, and deployment.
 
-🔗 **Links:** [View Landing Page](https://zaera.framer.website) • [Download on Google Play](https://play.google.com/store/apps/details?id=com.zaera.app) 
+**Links:** [Landing Page](https://zaera.framer.website) · [Google Play](https://play.google.com/store/apps/details?id=com.zaera.app)
 
-*Focus: Mobile Engineering · Product Development · UX · Full-Stack Integration*
+**Focus:** Mobile Engineering · Product Development · Full-Stack Integration
 
 ---
 
-## Research
+## Research Interests
 
-My research interests include:
+My research interests lie at the intersection of **Quantum Machine Learning, Explainable AI, and Intelligent Systems**.
 
-**Explainable AI · Trustworthy AI · Quantum Machine Learning · Computer Vision · Intelligent Systems**
+My current research focuses on exploring quantum machine learning approaches for cryptanalysis, alongside investigating explainability and trustworthiness in hybrid quantum-classical models.
 
-I am particularly interested in understanding not only whether an AI system works, but **why it works, how it behaves, and how research ideas can be translated into usable systems.**
+I am particularly interested in understanding how intelligent models learn, why they make certain decisions, and how emerging computational paradigms can address complex problems.
 
-### Publication
+**Research Areas:**
+- Quantum Machine Learning and Hybrid Quantum-Classical Models
+- Quantum Applications in Cryptanalysis
+- Explainable and Trustworthy AI
+- Computer Vision and Deep Learning
+- Intelligent Learning Systems
+
+---
+
+## Research & Preprints
 
 **Towards Trustworthy Quantum Machine Learning in Clinical Diagnostics: A Multi-Method Explainability Study of a Hybrid Quantum-Classical Neural Network for Liver Disease Detection**
 
-[ResearchGate](https://doi.org/10.13140/RG.2.2.11569.34403)
+A research study investigating explainability techniques for understanding the behavior of hybrid quantum-classical neural networks in clinical prediction tasks.
+
+[ResearchGate / DOI](https://doi.org/10.13140/RG.2.2.11569.34403)
 
 ---
 
 ## Currently Exploring
 
-* Generative AI and LLM applications
-* Retrieval-Augmented Generation (RAG)
-* AI agents and tool-using systems
-* Production-oriented AI APIs
-* Explainable and trustworthy AI
-* Quantum Machine Learning
+- Quantum Machine Learning for Cryptanalysis
+- Hybrid Quantum-Classical Architectures
+- Explainable and Trustworthy AI
+- Generative AI and Large Language Models
+- Retrieval-Augmented Generation (RAG)
+- Agentic AI and Tool-Using Systems
 
 ---
 
-## Connect
+## Technical Stack
 
-[LinkedIn](https://www.linkedin.com/in/fatimamasoodfm/) · [ORCID](https://orcid.org/0009-0007-4172-6982) · [Kaggle](https://www.kaggle.com/fatemadev) · [ResearchGate](https://www.researchgate.net/profile/Fatima-Masood-17)
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+
+**AI & Machine Learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+
+**Quantum Computing**
+
+![PennyLane](https://img.shields.io/badge/PennyLane-6F42C1?style=flat)
+![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=flat)
+
+**Backend & Development**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+
+---
+
+## GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fatimasood&show_icons=true&theme=transparent&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fatimasood&layout=compact&theme=transparent&hide_border=true)
+
+---
+
+## Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fatimamasoodfm/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/fatimasood/)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-4172-6982)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=flat&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Fatima-Masood-17)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/fatemadev)
 
 ---
 
