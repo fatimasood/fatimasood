@@ -2,7 +2,7 @@
 
 ### AI & Software Engineer | Quantum AI Graduate Researcher
 
-I build intelligent systems at the intersection of **AI research and software engineering** — translating machine learning research into practical, explainable, and deployable applications.
+I build intelligent systems at the intersection of **AI and software engineering** translating machine learning research into practical, explainable, and deployable applications.
 
 My work spans machine learning, computer vision, generative AI, RAG systems, AI agents, and hybrid quantum-classical learning, with a strong interest in building AI systems that are effective, interpretable, and scalable.
 
@@ -10,7 +10,7 @@ My work spans machine learning, computer vision, generative AI, RAG systems, AI 
 
 ## Research Affiliation
 
-- **Research Engineer (QML & AI)** — Quantum Computing Lab (QCL), NUST
+- **Research Engineer (QML & AI)** Quantum Computing Lab (QCL), NUST
 
 ---
 
